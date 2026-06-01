@@ -1,0 +1,7 @@
+﻿# Tell GitHub Linguist to ignore generated/vendored files for language stats
+
+# Plotly HTML exports are generated outputs, not source
+data/processed/*.html linguist-generated=true
+
+# Jupyter notebooks inflate the stats — mark as documentation
+notebooks/*.ipynb linguist-documentation=true
