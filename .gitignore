@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data — large CSVs, re-fetchable from NBA API
+data/raw/*.csv
+
+# Generated PNGs — reproducible from notebooks
+data/processed/*.png
+
+# OS
+.DS_Store
+Thumbs.db

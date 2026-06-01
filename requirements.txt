@@ -1,0 +1,40 @@
+# ============================================================
+#  NBA Form & Gravity Analysis — Python Dependencies
+#  Compatible with Python 3.13+
+#  Generated: 2026-05-25
+# ============================================================
+
+# ── NBA Data ─────────────────────────────────────────────────
+nba_api==1.4.1                # NBA.com stats API wrapper
+
+# ── Core Data Stack ──────────────────────────────────────────
+pandas>=2.2.0                 # DataFrames and time-series manipulation
+numpy>=1.26.0                 # Numerical computing
+scipy>=1.12.0                 # Statistical distributions, z-scores, p-values
+pyarrow>=16.0.0               # Parquet I/O (fast columnar storage)
+
+# ── Visualisation ────────────────────────────────────────────
+matplotlib>=3.9.0             # Base plotting library
+seaborn>=0.13.0               # Statistical visualisation (heat-maps, distributions)
+plotly>=5.22.0                # Interactive charts and dashboards
+kaleido==0.2.1                # Plotly static image export (PNG/SVG)
+
+# ── Jupyter Environment ──────────────────────────────────────
+jupyter>=1.0.0                # Classic Jupyter (nbconvert, nbformat, etc.)
+jupyterlab>=4.1.0             # Modern notebook UI
+ipykernel>=6.29.0             # IPython kernel for VS Code notebooks
+ipywidgets>=8.1.0             # Interactive widgets inside notebooks
+nbformat>=5.10.0              # Notebook file format utilities
+
+# ── Robustness & Utilities ───────────────────────────────────
+requests>=2.32.0              # HTTP client (used internally by nba_api)
+tenacity>=8.3.0               # Retry logic with exponential backoff
+tqdm>=4.66.0                  # Progress bars for long-running fetches
+python-dateutil>=2.9.0        # Date parsing helpers
+
+# ── Data Validation ──────────────────────────────────────────
+pydantic>=2.7.0               # Runtime data validation and settings management
+
+# ── Testing ──────────────────────────────────────────────────
+pytest>=8.2.0                 # Test runner
+pytest-cov>=5.0.0             # Coverage reporting
